@@ -3,6 +3,14 @@ import json
 import os
 
 import torch
+import transformers
+
+if int(transformers.__version__.split(".")[0]) >= 5:
+    raise SystemExit(
+        "MuQ currently requires transformers 4.x; "
+        "install it with: pip install 'transformers==4.46.3'"
+    )
+
 from muq import MuQ
 
 

@@ -1,0 +1,4 @@
+muq
+onnxscript
+# MuQ is not compatible with transformers 5.x.
+transformers==4.46.3

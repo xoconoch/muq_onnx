@@ -22,8 +22,12 @@ SHA256 (muq_v0.2.0.onnx):
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install muq onnxscript
+pip install -r requirements.txt
 ```
+
+MuQ is not compatible with `transformers` 5.x. The requirements file pins
+`transformers==4.46.3`; the exporter refuses to run on 5.x instead of failing
+deep inside the model.
 
 ## Export
 
