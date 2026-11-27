@@ -1,0 +1,40 @@
+{
+  "model": "OpenMuQ/MuQ-large-msd-iter",
+  "sample_rate": 24000,
+  "duration_seconds": 30.0,
+  "samples": 720000,
+  "embedding_dim": 1024,
+  "hidden_state_count": 13,
+  "layer_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "output_names": [
+    "layer_0",
+    "layer_1",
+    "layer_2",
+    "layer_3",
+    "layer_4",
+    "layer_5",
+    "layer_6",
+    "layer_7",
+    "layer_8",
+    "layer_9",
+    "layer_10",
+    "layer_11",
+    "layer_12"
+  ],
+  "frame_rate_hz": 25,
+  "layer_convention": "index 0 is the conv feature output; indices 1..N are transformer layers, with N being the final layer used by last_hidden_state"
+}
