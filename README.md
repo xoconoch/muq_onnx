@@ -7,6 +7,17 @@ states. `layer_0` is the convolutional feature output; `layer_1` through
 `layer_N` are the transformer layers, and layer `N` is the final layer used by
 MuQ's `last_hidden_state`.
 
+## Released model
+
+The current release is
+[`v0.2.0`](https://github.com/xoconoch/muq_onnx/releases/tag/v0.2.0): 30-second
+windows, all 13 hidden states.
+
+```
+SHA256 (muq_v0.2.0.onnx):
+905540a6afc1383885c5a59870086f634c3060c4d9d757709e2ed73c926097b2
+```
+
 ## Setup
 
 ```bash
